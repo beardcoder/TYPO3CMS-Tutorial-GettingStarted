@@ -254,7 +254,8 @@ Copy the default theme:
         and activate it again. Its type is then **Local**.
 
 You can now edit files in this new location, for example CSS files in
-:folder:`packages/theme-camino/Resources/Public/Css`.
+:folder:`packages/theme-camino/Resources/Public/Css` in Composer mode, or in
+:folder:`typo3conf/ext/theme_camino/Resources/Public/Css` in Classic mode.
 
 
 ..  _quickstart-customize-extend:
@@ -284,7 +285,7 @@ Then require the new theme using its Composer name, for example:
 
 ..  code-block:: bash
 
-    ddev composer req myvendor/theme-pluto:@dev
+    ddev composer req myvendor/theme_pluto:@dev
 
 You can now create a file
 :file:`packages/theme_pluto/Configuration/Sets/theme_pluto/setup.typoscript`

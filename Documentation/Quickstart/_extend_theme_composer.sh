@@ -5,7 +5,7 @@ ddev typo3 make:extension
 # Composer package name:
 #  > myvendor/theme_pluto
 
-Keep the default values for all other questions.
+# Keep the default values for all other questions.
 
 ddev typo3 make:site-set
 
