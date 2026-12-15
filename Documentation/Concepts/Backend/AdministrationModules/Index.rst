@@ -101,8 +101,8 @@ Webhooks (optional)
 
 This module is only available if the system extension
 :composer:`typo3/cms-webhooks` is installed. This extension handles **outgoing**
-webhooks to TYPO3. It also provides a corresponding backend module to manage
-webhook records in TYPO3.
+webhooks from TYPO3 to other systems. It also provides a corresponding backend
+module to manage webhook records in TYPO3.
 
 It has its own manual:
 :ref:`TYPO3 Webhooks <typo3/cms-webhooks:start>`.

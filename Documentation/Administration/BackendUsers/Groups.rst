@@ -38,8 +38,8 @@ These two user groups can be auto-created by the following TYPO3 console command
 
             vendor/bin/typo3 setup:begroups:default -g Both
 
-There is, as of date now, a way to create these groups using the backend or install
-tool API (See open issue https://forge.typo3.org/issues/106098 ).
+There is currently no way to create these groups in the backend or in the
+Install Tool (see the open issue `#106098 <https://forge.typo3.org/issues/106098>`__).
 
 The `TYPO3 Editors Guide <https://docs.typo3.org/permalink/t3editors:start>`_
 expects that your user belongs to one of these two groups, with some additions.
@@ -50,8 +50,8 @@ Grant access to the user_upload folder (file mounts)
 ====================================================
 
 The :ref:`automatically created user groups <backend-users-groups-quick>` from
-the previous step have access to the :guilabel:`Media` module, however, as
-the file mount is created automatically, they will only see an error message:
+the previous step have access to the :guilabel:`Media` module. However, as
+the command does not create a file mount, they will only see an error message:
 
 ..  figure:: /Images/ManualScreenshots/BackendUser/MissingFolderPermissions.png
     :zoom: gallery

@@ -89,7 +89,7 @@ When creating the user check the "Admin" option:
     When you check the Admin option the form needs to reload once. Answer the dialogue with "OK".
 
 You can :ref:`Grant System Maintainer rights <backend-users-system-maintainer>`
-in module :guilabel:`System > Maintenance` later on.
+in module :guilabel:`System > Settings` later on.
 
 ..  _backend-users-admin-install-tool:
 
@@ -103,7 +103,7 @@ the Install Tool password defined during the installation process.
     :zoom: gallery
     :alt: The Install Tool: Create Administrative User, Create new administrative users and grant them system maintainer privileges (optional).
 
-    In the module "Maintenance" module use the button "Create Administrator".
+    In the module "Maintenance" use the button "Create Administrator".
 
 If they should be a System Maintainer check the box.
 
@@ -132,7 +132,7 @@ should be granted "System Maintainer" rights.
     :zoom: gallery
     :alt: "Manage System Maintainers" window in the module System > Settings.
 
-    Disabled backend admins are marked with [DISABLED], you can choose them any way.
+    Disabled backend admins are marked with [DISABLED], you can choose them anyway.
 
 On saving the changes are written to file :file:`config/system/settings.php`
 therefore this file needs to be writable.
